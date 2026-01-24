@@ -1,0 +1,100 @@
+:root {
+  --primary-color: #007bff;
+  --secondary-color: #6c757d;
+  --background-color: #f8f9fa;
+  --text-color: #212529;
+  --light-gray: #e9ecef;
+  --white: #fff;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  margin: 0;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+.container {
+  max-width: 100vw;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.header {
+  background-color: var(--white);
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--light-gray);
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: var(--primary-color);
+}
+
+.hero {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.hero h2 {
+  margin-top: 0;
+  font-size: 3rem;
+}
+
+.hero p {
+  font-size: 1.25rem;
+  margin-bottom: 0;
+}
+
+.section {
+  padding: 3rem 1.5rem;
+}
+
+.section:nth-child(odd) {
+  background-color: var(--white);
+}
+
+.section h3 {
+  font-size: 2rem;
+  color: var(--primary-color);
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 2rem;
+}
+
+.section ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.section li {
+  background-color: var(--white);
+  padding: 1.5rem;
+  border: 1px solid var(--light-gray);
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.section li:hover {
+  transform: translateY(-5px);
+}
+
+.section li h4 {
+  margin-top: 0;
+  color: var(--secondary-color);
+}
+
+.footer {
+  background-color: #343a40;
+  color: var(--white);
+  text-align: center;
+  padding: 1.5rem;
+}
